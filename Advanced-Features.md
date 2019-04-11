@@ -1,0 +1,2 @@
+# Adding functions based on GraphQL fields
+If you want to add a graphql function which depends on a GraphQL field you only need to add the SqlGraphQLFunc attribute and add the correct properties to the annotation. Those are documented in the code which should be available via Intellisense
