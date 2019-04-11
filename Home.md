@@ -1,1 +1,2 @@
-Welcome to the GraphQL.Annotations.TSql wiki!
+* Usage
+  * [Mutable Objects](Mutable-Objects)
