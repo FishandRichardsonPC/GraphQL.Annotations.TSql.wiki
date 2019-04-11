@@ -10,7 +10,9 @@ public ClassName Mutate(ResolveFieldContext context, ClassNameMutable input)
 	return SqlFieldMutator.Mutate<ClassName, ClassNameMutable>(context, input);
 }
 ```
-This will allow you to edit the object using the object's name when doing a mutation. 
+This will allow you to edit create and edit objects using the object's name when doing a mutation. If you need fields 
+skipped when doing an insert (ex. Auto Increment Ids) set the `SkipOnInsert` property of the `SqlGraphQLField` attribute
+to true for those fields   
 
 Optional: To enable Delete
 Add the `IDeleteResolver<TIdType>` interface to your query class. `TIdType` should be replaced with the type of your identifier. Inside that class you will also need to add a Delete method. You can use the following template:
